@@ -1,0 +1,20 @@
+/* Debnath Studio · project details for the website (fictional practice). Edit freely. */
+(window.PD=window.PD||{})["sundial-pavilion"]={
+ "f":[["The triangle","Equilateral, 100 m a side; B and C on the meridian, A to the east"],["Under cover","1,720 m²: ring 820, café 264, gates 250, walks 385"],["B · the oculus ring","Ø 32 m reciprocal frame of 24 glulam beams, oculus Ø 1.2 m"],["A · the slit roof","22 × 14 m, nine spruce portals, a 300 mm slit on the meridian"],["C · the hour gates","13 gates, 6 m deep, 4.2–7.4 m high, louvres set to the sun's height"],["The walks","237 m, slits on the centre lines, lit at 09:16, 12:00 and 14:44"],["Assembly","3 weeks with 10 people; bolted, numbered, no concrete"],["Construction cost","DKK 9.8 m"]],
+ "site":"The great lawn of Fælledparken in Østerbro, Copenhagen, south of Blegdamsvej: open grass, lime avenues and groves at the edges, and a summer crowd from the whole city.",
+ "prog":[["B · events under the oculus · 300 seats","820 m²"],["A · café and workshop","264 m²"],["C · the hour gates and the stone disc","250 m²"],["The three covered walks","385 m²"],["The meadow and the compass stone","2,600 m² outdoors"]],
+ "mv":[["Three ways to read the sun","A spot of light from the oculus walks a floor of hour lines and date curves; a line of light from the café slit crosses brass hour bars; and at each hour one of thirteen gates lets the sun straight through."],["A triangle, not a line","The ring and the gates sit on the meridian, 100 m apart; the café is the third corner. Inside is a meadow with a compass stone; outside, the park."],["Every walk is a dial","Each covered walk has a slit along its centre line. When the sun stands in line with the walk, the slit's light lands on the brass line in the deck: the morning walk at 09:16, the meridian walk at 12:00, the afternoon walk at 14:44."],["Built to be unbolted","Every beam, frame, louvre and deck board is bolted and numbered, on adjustable pedestals with no concrete. It has been moved and rebuilt twice."]],
+ "mat":[["Structure","Spruce glulam, galvanised steel shoes and nodes"],["Roofs","Larch boards on timber cassettes; zinc cover strips on the ring's beam lines"],["Decks","Larch boards on adjustable pedestals"],["Inlays","Brass hour lines, date curves, numerals and the noon lines"]],
+ "sus":[["100%","Parts reused"],["0","Concrete foundations"],["3","Sites so far"],["3 wks","To assemble"]],
+ "team":[["Structural engineer","Halvorsen Structural"],["Fabricator","Tømrer Lund & Co."],["Astronomy","Tycho Brahe Planetarium"],["Lighting","Klima Lab"]]
+};
+PD["sundial-pavilion"].story={
+ "t":"Three dials, three walks, one triangle.",
+ "ins":["Old garden sundials and noon lines in cathedral floors","The reciprocal frame: beams that hold each other up","Summer in Fælledparken, when the whole city lies on the grass","A clock you can walk through"],
+ "ch":[
+  ["Three ideas","We drew four options for a summer pavilion. A box with a slit in its roof; a round roof with one hole of light; a fan of gates aimed at the sun; a tilted ring. The client liked three of them, so we kept all three, as separate buildings."],
+  ["In a triangle","Set out in a line they read as a corridor. Set out in a triangle they make a place: the ring and the gates on the meridian, the café to the east, and a meadow in the middle with a compass stone."],
+  ["Every walk is a dial","The three covered walks that join them each have a slit along the ridge. Once a day the sun stands exactly in line with each walk and the light lands on its brass line: 09:16, 12:00, 14:44 on midsummer."],
+  ["Built to move","Everything is spruce and larch, bolted and numbered, standing on adjustable pedestals. The pavilion leaves the lawn as it found it, and has already been rebuilt twice."]],
+ "cs":["Sketch 1 · three dials in a triangle","Sketch 2 · site plan on the great lawn","Sketch 3 · three walks, three times","Sketch 4 · from the south-west, a summer afternoon"],
+ "sk":["Model sketch · axonometric of the triangle","Model sketch · plan of the decks","Model sketch · elevation from the south"]};

@@ -1,0 +1,31 @@
+/* The homepage film: one chapter for every project. Cameras a (arriving) and b (leaving): az, el in degrees, d in site radii, q in metres, sx: which side the points stand on; c is the exact camera of the picture ph.
+   night 0 = 16:24, 1 = after dark. show and morph are screens of scrolling. */
+window.AL_CHAPTERS=[
+ {s:'falesia-resort',show:2.0,morph:0.9,hero:.95,a:{az:46,el:22,d:2.53,q:[0,48,0],f:34,sx:0.25,sy:.02},b:{az:31,el:19,d:2.27,q:[0,48,0],f:34,sx:0.25,sy:.02},night:[[1.24,.03],[2.63,1]],birds:.5,ph:'assets/home/falesia-resort_4k.webp',c:{p:[95,55,110],q:[0,40,0],f:40},b1:[.030,.030,.032]},
+ {s:'kiln-studios',show:1.05,morph:0.9,a:{az:46,el:22,d:2.55,q:[0,12,0],f:34,sx:-0.25,sy:.02},b:{az:31,el:19,d:2.28,q:[0,12,0],f:34,sx:-0.25,sy:.02},night:.03,birds:.5,ph:'assets/home/kiln-studios_4k.webp',c:{p:[70,45,95],q:[0,3,0],f:36},b1:[.036,.028,.024]},
+ {s:'lys-station',show:1.05,morph:0.9,a:{az:46,el:22,d:2.73,q:[0,2,0],f:34,sx:0.25,sy:.02},b:{az:31,el:19,d:2.44,q:[0,2,0],f:34,sx:0.25,sy:.02},night:.03,birds:.5,ph:'assets/home/lys-station_4k.webp',c:{p:[95,60,130],q:[0,-3,0],f:36},b1:[.030,.030,.036]},
+ {s:'hav-arena',show:1.05,morph:0.9,a:{az:46,el:22,d:2.43,q:[0,16,0],f:34,sx:-0.25,sy:.02},b:{az:31,el:19,d:2.17,q:[0,16,0],f:34,sx:-0.25,sy:.02},night:.03,birds:.5,ph:'assets/home/hav-arena_4k.webp',c:{p:[60,120,90],q:[0,0,0],f:38},b1:[.022,.028,.030]},
+ {s:'terrace-market',show:1.05,morph:0.9,a:{az:46,el:22,d:2.37,q:[0,10,0],f:34,sx:0.25,sy:.02},b:{az:31,el:19,d:2.12,q:[0,10,0],f:34,sx:0.25,sy:.02},night:.03,birds:.5,ph:'assets/home/terrace-market_4k.webp',c:{p:[30,45,110],q:[0,4,0],f:40},b1:[.034,.029,.026]},
+ {s:'quarry-theatre',show:0.85,morph:0.8,a:{az:46,el:22,d:2.32,q:[0,-12,0],f:34,sx:-0.25,sy:.02},b:{az:31,el:19,d:2.07,q:[0,-12,0],f:34,sx:-0.25,sy:.02},night:.03,birds:.5},
+ {s:'saltwater-baths',show:0.85,morph:0.8,a:{az:46,el:22,d:2.37,q:[0,7,0],f:34,sx:0.25,sy:.02},b:{az:31,el:19,d:2.12,q:[0,7,0],f:34,sx:0.25,sy:.02},night:.03,birds:.5},
+ {s:'timber-ten',show:0.85,morph:0.8,a:{az:46,el:22,d:2.79,q:[0,28,0],f:34,sx:-0.25,sy:.02},b:{az:31,el:19,d:2.49,q:[0,28,0],f:34,sx:-0.25,sy:.02},night:[[0.53,.03],[1.41,1]],birds:.5},
+ {s:'falesia-headland',show:0.85,morph:0.8,a:{az:46,el:22,d:2.53,q:[0,48,0],f:34,sx:0.25,sy:.02},b:{az:31,el:19,d:2.27,q:[0,48,0],f:34,sx:0.25,sy:.02},night:[[0.53,.03],[1.41,1]],birds:.5},
+ {s:'saline-hotel',show:0.85,morph:0.8,a:{az:46,el:22,d:2.48,q:[0,40,0],f:34,sx:-0.25,sy:.02},b:{az:31,el:19,d:2.22,q:[0,40,0],f:34,sx:-0.25,sy:.02},night:[[0.53,.03],[1.41,1]],birds:.5},
+ {s:'old-mill-hotel',show:0.85,morph:0.8,a:{az:46,el:22,d:2.55,q:[0,10,0],f:34,sx:0.25,sy:.02},b:{az:31,el:19,d:2.28,q:[0,10,0],f:34,sx:0.25,sy:.02},night:[[0.53,.03],[1.41,1]],birds:.5},
+ {s:'lumen-chapel',show:0.85,morph:0.8,a:{az:46,el:22,d:2.16,q:[0,5,0],f:34,sx:-0.25,sy:.02},b:{az:31,el:19,d:1.93,q:[0,5,0],f:34,sx:-0.25,sy:.02},night:.03,birds:.5},
+ {s:'hearth-housing',show:0.85,morph:0.8,a:{az:46,el:22,d:2.55,q:[0,16,0],f:34,sx:0.25,sy:.02},b:{az:31,el:19,d:2.28,q:[0,16,0],f:34,sx:0.25,sy:.02},night:[[0.53,.03],[1.41,1]],birds:.5},
+ {s:'canal-school',show:0.85,morph:0.8,a:{az:46,el:22,d:2.67,q:[0,10,0],f:34,sx:-0.25,sy:.02},b:{az:31,el:19,d:2.38,q:[0,10,0],f:34,sx:-0.25,sy:.02},night:.03,birds:.5},
+ {s:'greenhouse-lab',show:0.85,morph:0.8,a:{az:46,el:22,d:2.55,q:[0,8,0],f:34,sx:0.25,sy:.02},b:{az:31,el:19,d:2.28,q:[0,8,0],f:34,sx:0.25,sy:.02},night:.03,birds:.5},
+ {s:'cordas-bridge',show:0.85,morph:0.8,a:{az:46,el:22,d:2.16,q:[0,12,0],f:34,sx:-0.25,sy:.02},b:{az:31,el:19,d:1.93,q:[0,12,0],f:34,sx:-0.25,sy:.02},night:.03,birds:.5},
+ {s:'harbour-clinic',show:0.85,morph:0.8,a:{az:46,el:22,d:2.37,q:[0,8,0],f:34,sx:0.25,sy:.02},b:{az:31,el:19,d:2.12,q:[0,8,0],f:34,sx:0.25,sy:.02},night:[[0.53,.03],[1.41,1]],birds:.5},
+ {s:'northlight-school',show:0.85,morph:0.8,a:{az:46,el:22,d:2.32,q:[0,5,0],f:34,sx:-0.25,sy:.02},b:{az:31,el:19,d:2.07,q:[0,5,0],f:34,sx:-0.25,sy:.02},night:[[0.53,.03],[1.41,1]],birds:.5},
+ {s:'atrium-works',show:0.85,morph:0.8,a:{az:46,el:22,d:2.32,q:[0,8,0],f:34,sx:0.25,sy:.02},b:{az:31,el:19,d:2.07,q:[0,8,0],f:34,sx:0.25,sy:.02},night:.03,birds:.5},
+ {s:'pier-pavilion',show:0.85,morph:0.8,a:{az:46,el:22,d:2.55,q:[0,6,0],f:34,sx:-0.25,sy:.02},b:{az:31,el:19,d:2.28,q:[0,6,0],f:34,sx:-0.25,sy:.02},night:[[0.53,.03],[1.41,1]],birds:.5},
+ {s:'sundial-pavilion',show:0.85,morph:0.8,a:{az:46,el:22,d:2.27,q:[0,3,0],f:34,sx:0.25,sy:.02},b:{az:31,el:19,d:2.03,q:[0,3,0],f:34,sx:0.25,sy:.02},night:.03,birds:.5},
+ {s:'signal-station',show:0.85,morph:0.8,a:{az:46,el:22,d:2.32,q:[0,6,0],f:34,sx:-0.25,sy:.02},b:{az:31,el:19,d:2.07,q:[0,6,0],f:34,sx:-0.25,sy:.02},night:.03,birds:.5},
+ {s:'fold-house',show:0.85,morph:0.8,a:{az:46,el:22,d:2.16,q:[0,4,0],f:34,sx:0.25,sy:.02},b:{az:31,el:19,d:1.93,q:[0,4,0],f:34,sx:0.25,sy:.02},night:.03,birds:.5},
+ {s:'orchard-house',show:0.85,morph:0.8,a:{az:46,el:22,d:2.16,q:[0,4,0],f:34,sx:-0.25,sy:.02},b:{az:31,el:19,d:1.93,q:[0,4,0],f:34,sx:-0.25,sy:.02},night:.03,birds:.5},
+ {s:'kestrel-tower',show:0.85,morph:0.8,a:{az:46,el:22,d:3.64,q:[0,49.5,0],f:34,sx:0.25,sy:.02},b:{az:31,el:19,d:3.26,q:[0,49.5,0],f:34,sx:0.25,sy:.02},night:[[0.53,.03],[1.41,1]],birds:.5},
+ {s:'tidewater-library',show:0.85,morph:0.8,a:{az:46,el:22,d:2.32,q:[0,6,0],f:34,sx:-0.25,sy:.02},b:{az:31,el:19,d:2.07,q:[0,6,0],f:34,sx:-0.25,sy:.02},night:.03,birds:.5},
+ {s:'city',city:1,show:1.5,title:'All together, one small city.',text:'Twenty-six buildings, each from its own scan, on plots of equal size. Point at one to read its name. Click to walk in.',a:{az:20,el:34,d:3.5,q:[0,0,0],f:34,sx:.10,sy:.04},b:{az:60,el:29,d:3.1,q:[0,0,0],f:34,sx:.08,sy:.03},night:[[-.6,1],[0,.0],[.25,0],[1.1,1]],birds:.5,b1:[.024,.028,.036],ap:.0024}
+];
